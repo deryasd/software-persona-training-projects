@@ -1,0 +1,102 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e293b;
+  background-color: #f1f5f9;
+}
+
+body {
+  margin: 0;
+  background-color: #f1f5f9;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.navbar {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a) !important;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+main.container {
+  max-width: 1100px;
+}
+
+.card {
+  border-radius: 16px;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08) !important;
+}
+
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.form-control,
+.form-select {
+  border-radius: 8px;
+  min-height: 44px;
+  border-color: #cbd5e1;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.form-label {
+  font-weight: 500;
+  color: #334155;
+}
+
+.progress {
+  height: 12px;
+  border-radius: 20px;
+  background-color: #e2e8f0;
+}
+
+.progress-bar {
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.badge {
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+footer {
+  color: #64748b;
+  font-size: 14px;
+}
+
+@media (max-width: 576px) {
+  .navbar span {
+    display: none;
+  }
+
+  main.container {
+    padding-top: 24px !important;
+  }
+}

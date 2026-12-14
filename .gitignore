@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+
+# Node.js ve React
+node_modules/
+dist/
+coverage/
+
+# Güvenlik
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+
+# Flutter ve Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.pub-cache/
+.pub/
+**/android/local.properties
+**/android/.gradle/
+**/ios/Pods/
+**/macos/Pods/
+**/ios/.symlinks/
+**/macos/.symlinks/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Veri tabanı
+*.bak
+*.mdf
+*.ldf
+
+# Geçici dosyalar
+*.log
+*.tmp
+~$*

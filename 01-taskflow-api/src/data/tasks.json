@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Develop Login API",
+    "description": "Implement user login endpoint",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "Derya",
+    "createdAt": "2026-12-12T10:00:00Z",
+    "updatedAt": "2026-12-12T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Database Design",
+    "description": "Design database schema",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "Musa",
+    "createdAt": "2026-12-12T11:00:00Z",
+    "updatedAt": "2026-12-12T11:00:00Z"
+  },
+  {
+    "id": 3,
+    "title": "API Documentation",
+    "description": "Prepare API documentation",
+    "status": "completed",
+    "priority": "low",
+    "assignee": "Ali",
+    "createdAt": "2026-12-12T12:00:00Z",
+    "updatedAt": "2026-12-12T12:00:00Z"
+  }
+]
